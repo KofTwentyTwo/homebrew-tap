@@ -1,0 +1,6 @@
+{
+  "purpose": "Initial central source syntax and secret scan qualification",
+  "coverage": "source-config; does not assert application build/test/deploy parity",
+  "source_base": "49e300930e5c4457501c4a62e50a5eaf6e72750b",
+  "workflow": "8fd9332f616af83874295603adab9a7fcf531f5e"
+}
