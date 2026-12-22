@@ -30,3 +30,11 @@ brew install --cask koftwentytwo/tap/darktable
 ```sh
 brew install --cask koftwentytwo/tap/commandtabfree
 ```
+
+## PerfectCup (cask)
+
+Ember Bluetooth LE smart mug companion for macOS (Apple Silicon).
+
+```sh
+brew install --cask koftwentytwo/tap/perfectcup
+```
