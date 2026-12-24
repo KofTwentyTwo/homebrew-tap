@@ -1,6 +1,6 @@
 cask "perfectcup" do
-  version "0.5.1"
-  sha256 "8b3ac1347ccb0d10a4e68149f2ebe47c18850c75693727038927e1c36106a727"
+  version "1.0.0"
+  sha256 "1732cde37419d262b1ae3d57647a5a96a7c12ae00b4337de493ea20ba778916a"
 
   url "https://git.kof22.com/KofTwentyTwo/PerfectCup/releases/download/v#{version}/PerfectCup-#{version}-macos-arm64.dmg"
   name "PerfectCup"
